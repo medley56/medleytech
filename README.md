@@ -1,10 +1,11 @@
 # Medley Technologies website
 
-The company website: one static page, no build step. GitHub Pages serves the `docs` folder.
+The company website: one static page plus a thank-you page, no build step. GitHub Pages serves the `docs` folder.
 
 | File | What it is |
 |---|---|
 | `docs/index.html` | The whole site: content, styles and form script |
+| `docs/thankyou.html` | Where the form sends people after a message goes through |
 | `docs/CNAME` | The custom domain |
 | `docs/.nojekyll` | Tells GitHub Pages to serve the files as they are |
 

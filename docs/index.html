@@ -181,8 +181,8 @@ footer{padding:28px max(5vw,20px);color:var(--soft);font-size:15px;border-top:1p
         body: JSON.stringify(data),
       });
       if (!response.ok) throw new Error('Status ' + response.status);
-      form.reset();
-      status.textContent = 'Thanks, your message is on its way. We’ll reply by email.';
+      location.assign('/thankyou');
+      return;
     } catch (error) {
       console.error(error);
       status.textContent = 'That didn’t send. Your message is still here, so please try again in a few minutes.';
