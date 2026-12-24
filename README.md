@@ -6,6 +6,8 @@ The company website: one static page plus a thank-you page, no build step. GitHu
 |---|---|
 | `docs/index.html` | The whole site: content, styles and form script |
 | `docs/thankyou.html` | Where the form sends people after a message goes through |
+| `docs/logo.svg` | The logo for teal backgrounds |
+| `docs/favicon.svg`, `favicon.png`, `apple-touch-icon.png` | Browser tab and phone icons |
 | `docs/CNAME` | The custom domain |
 | `docs/.nojekyll` | Tells GitHub Pages to serve the files as they are |
 
