@@ -138,8 +138,8 @@ footer{padding:28px max(5vw,20px);color:var(--soft);font-size:15px;border-top:1p
   <h2>Have something that should be in use by now?</h2>
   <p>Send a few sentences about what it does and what’s in the way. If we’re not the right people for it, we’ll say so.</p>
   <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
-    <!-- Paste your Web3Forms access key here. It is safe to publish: it can only send mail to you. -->
-    <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY">
+    <!-- Web3Forms access key. It is public by design: it can only send mail to us. -->
+    <input type="hidden" name="access_key" value="58f76668-c082-4f2d-bd2a-5cdf2b8ba18e">
     <input type="hidden" name="subject" value="New message from the Medley Technologies website">
     <input class="trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
     <label>Name<input id="name" name="name" autocomplete="name" required maxlength="100"></label>
@@ -168,10 +168,6 @@ footer{padding:28px max(5vw,20px);color:var(--soft);font-size:15px;border-top:1p
   form.addEventListener('submit', async (event) => {
     event.preventDefault();
     const data = Object.fromEntries(new FormData(form));
-    if (data.access_key === 'YOUR_ACCESS_KEY') {
-      status.textContent = 'This form isn’t connected yet, so nothing was sent.';
-      return;
-    }
     if (!data['h-captcha-response']) {
       status.textContent = 'Please complete the check above the button first.';
       return;
