@@ -1,45 +1,29 @@
 {
-  "name": "Medley Technologies Website Development Container",
-  "build": {
-    "dockerfile": "Dockerfile"
+  "name": "Medley Technologies website",
+  "image": "mcr.microsoft.com/devcontainers/python:3-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
   },
-  "runArgs": [
-    "--cap-add=NET_ADMIN",
-    "--cap-add=NET_RAW"
-  ],
-  "forwardPorts": [
-    1313
-  ],
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": {
+      "label": "Website",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "postAttachCommand": "python3 -m http.server 8000 --directory docs",
   "customizations": {
     "vscode": {
       "extensions": [
-        "dbaeumer.vscode-eslint",
         "anthropic.claude-code",
         "github.copilot",
-        "github.copilot-chat"
+        "github.copilot-chat",
+        "ms-vscode.live-server"
       ],
       "settings": {
-        "editor.formatOnSave": true,
-        "editor.codeActionsOnSave": {
-          "source.fixAll.eslint": "explicit"
-        },
-        "terminal.integrated.defaultProfile.linux": "zsh",
-        "terminal.integrated.profiles.linux": {
-          "bash": {
-            "path": "bash",
-            "icon": "terminal-bash"
-          },
-          "zsh": {
-            "path": "zsh"
-          }
-        }
+        "livePreview.serverRoot": "/docs",
+        "terminal.integrated.defaultProfile.linux": "zsh"
       }
     }
-  },
-  "remoteUser": "node",
-  "remoteEnv": {
-    "NODE_OPTIONS": "--max-old-space-size=4096",
-    "CLAUDE_CONFIG_DIR": "/home/node/.claude",
-    "POWERLEVEL9K_DISABLE_GITSTATUS": "true"
   }
 }
