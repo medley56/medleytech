@@ -182,7 +182,11 @@ footer{padding:28px max(5vw,20px);color:var(--soft);font-size:15px;border-top:1p
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify(data),
       });
-      if (!response.ok) throw new Error('Status ' + response.status);
+      if (!response.ok) {
+        // Record the reason Web3Forms gives, so failures can be diagnosed from the browser console.
+        const reason = await response.text();
+        throw new Error(`Web3Forms returned ${response.status}: ${reason}`);
+      }
       location.assign('/thankyou');
       return;
     } catch (error) {
@@ -194,6 +198,7 @@ footer{padding:28px max(5vw,20px);color:var(--soft);font-size:15px;border-top:1p
   });
 }
 </script>
-<script src="https://js.hcaptcha.com/1/api.js" async defer></script>
+<!-- recaptchacompat=off is required: without it hCaptcha also sends a reCAPTCHA field, which Web3Forms rejects on free accounts -->
+<script src="https://js.hcaptcha.com/1/api.js?recaptchacompat=off" async defer></script>
 </body>
 </html>
