@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medley Technologies</title>
+<meta name="description" content="Medley Technologies is a small engineering company in Boulder, Colorado. We turn proven research into software and systems people can depend on.">
+<meta property="og:title" content="Medley Technologies">
+<meta property="og:description" content="From research to operations. Medley Technologies is a small engineering company in Boulder, Colorado. We turn proven research into software and systems people can depend on.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2308767F'/%3E%3Cpath d='M0 23H9V10H20V23H32' fill='none' stroke='%23FFD166' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--page:light-dark(#FFFFFF,#00161C);--panel:light-dark(#D8F1F1,#092B33);--line:light-dark(#A9CFD1,#24505A);--ink:light-dark(#0C2E36,#E6F1F4);--soft:light-dark(#46626A,#A3BCC3);--teal:#08767F;--yellow:#FFD166}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--page);color:var(--ink);font:400 17px/1.55 Figtree,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.1;text-wrap:balance}
+h3{font-size:21px;line-height:1.25}
+.band{padding:clamp(48px,7vw,96px) max(5vw,20px)}
+.in{max-width:1120px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:6px;font-weight:600;text-decoration:none}
+.btn:hover{text-decoration:underline}
+a:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--teal);color:#fff}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px max(5vw,20px)}
+.top b{font-size:20px}
+.top nav{display:flex;gap:6px}
+.top nav a{color:#fff;font-weight:600;padding:10px;text-decoration:none}
+.top nav a:hover{text-decoration:underline}
+.hero .pulse{display:block;width:100%;height:clamp(110px,17vw,220px)}
+.hero h1{font-size:clamp(42px,7.6vw,92px);line-height:1;letter-spacing:-.015em;max-width:9em;text-wrap:balance}
+.say{padding:clamp(28px,4vw,52px) max(5vw,20px) clamp(44px,6vw,80px)}
+.say p{font-size:clamp(18px,2vw,22px);line-height:1.5;max-width:34em;margin:22px 0 30px}
+.say .btn{background:#fff;color:#0C2E36}
+@media(max-width:620px){.top nav a:not(:last-child){display:none}}
+</style>
+<header class="hero">
+  <div class="top"><b>Medley Technologies</b>
+    <nav aria-label="Main"><a href="#work">What we do</a><a href="#who">Who it’s for</a><a href="#contact">Contact</a></nav>
+  </div>
+  <svg class="pulse" aria-hidden="true" viewBox="0 0 1000 200" preserveAspectRatio="none"><path d="M-10 165H150V35H290V165H390V35H630V165H705V35H785V165H1010" fill="none" stroke="#FFD166" stroke-width="20" vector-effect="non-scaling-stroke"/></svg>
+  <div class="say"><div class="in">
+    <h1>From research to operations</h1>
+    <p>Plenty of good work stalls after it’s been proven, because running it every day is a different job from inventing it. We do that second job, in software and hardware.</p>
+    <a class="btn" href="#contact">Tell us about your project</a>
+  </div></div>
+</header>
+
+<main>
+<style>
+.rows{margin-top:36px}
+.rows>div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px clamp(24px,5vw,72px);padding:24px 0;border-top:1px solid var(--line)}
+.rows>div:last-child{border-bottom:1px solid var(--line)}
+.rows p{color:var(--soft)}
+@media(max-width:760px){.rows>div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="work"><div class="in">
+  <h2>What we do</h2>
+  <div class="rows">
+    <div><h3>Take prototypes into service</h3><p>We rebuild research code and one-off hardware so other people can run it, test it and maintain it.</p></div>
+    <div><h3>Modernize what already works</h3><p>Older tools and designs often hold good ideas on obsolete platforms. We keep the idea and replace what’s holding it back.</p></div>
+    <div><h3>Build the systems around it</h3><p>Data pipelines, embedded software, cloud services and the integration work that connects them.</p></div>
+    <div><h3>Answer the open questions</h3><p>Feasibility studies, analysis and prototypes, for when it isn’t clear yet whether an idea will hold up.</p></div>
+  </div>
+</div></section>
+
+<style>
+.bg{background:var(--panel)}
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,56px);margin-top:36px}
+.who p{margin-top:10px}
+@media(max-width:760px){.who{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band bg" id="who"><div class="in">
+  <h2>Who it’s for</h2>
+  <div class="who">
+    <div><h3>Research institutes</h3><p>You have the expertise and the result. We add the engineering to put it to work, and we can help write the proposal that funds it.</p></div>
+    <div><h3>Prime contractors</h3><p>You need a specialist for a defined piece of the work. We’re small, direct and easy to bring onto a team.</p></div>
+    <div><h3>Agencies and companies</h3><p>You need something that works every day. We scope it, build it and hand it over documented.</p></div>
+  </div>
+</div></section>
+
+<style>
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px)}
+.split p+p{margin-top:16px}
+.split .big{font-size:clamp(19px,2.1vw,23px);line-height:1.45}
+@media(max-width:760px){.split{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="in split">
+  <h2>We come from space science</h2>
+  <div>
+    <p class="big">Our background is research software for space science, where the details matter and you often can’t collect the data twice.</p>
+    <p>The same gap between a result and a working system shows up in biomedical, energy, security and defense work. The rules change from field to field. The engineering discipline doesn’t.</p>
+  </div>
+</div></section>
+
+<style>
+.how{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(28px,5vw,72px);margin-top:36px}
+.how p{margin-top:6px}
+@media(max-width:620px){.how{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band bg"><div class="in">
+  <h2>How we work</h2>
+  <div class="how">
+    <div><h3>Small on purpose</h3><p>You talk to the person doing the work, and you pay for engineering, not layers of management.</p></div>
+    <div><h3>Risks first</h3><p>We start with the part most likely to fail, while it’s still cheap to change course.</p></div>
+    <div><h3>Scope and price in writing</h3><p>Before work starts, including what isn’t covered.</p></div>
+    <div><h3>Built to hand over</h3><p>Tested and documented, so you can run it without us.</p></div>
+  </div>
+</div></section>
+
+<style>
+.contact p{margin-top:14px;max-width:36em}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:720px;margin-top:32px}
+form label{display:grid;gap:6px;font-weight:600}
+form input:not([type=checkbox]),form textarea{width:100%;min-height:48px;padding:11px 14px;border:1px solid var(--soft);border-radius:0;background:var(--page);color:var(--ink);font:inherit;font-weight:400}
+form textarea{min-height:150px;resize:vertical}
+form :is(input,textarea):focus-visible{outline:3px solid var(--teal);outline-offset:1px}
+form .full{grid-column:1/-1}
+form .trap{display:none}
+form button{border:0;background:var(--teal);color:#fff;font:inherit;font-weight:600;cursor:pointer;justify-self:start}
+form button:disabled{opacity:.6;cursor:wait}
+form button:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+form .note{margin:0;font-size:15px;color:var(--soft)}
+#status{margin:0;font-weight:600}
+#status:empty{display:none}
+@media(max-width:560px){form{grid-template-columns:minmax(0,1fr)}}
+footer{padding:28px max(5vw,20px);color:var(--soft);font-size:15px;border-top:1px solid var(--line)}
+</style>
+<section class="band contact" id="contact"><div class="in">
+  <h2>Have something that should be in use by now?</h2>
+  <p>Send a few sentences about what it does and what’s in the way. If we’re not the right people for it, we’ll say so.</p>
+  <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+    <!-- Web3Forms access key. It is public by design: it can only send mail to us. -->
+    <input type="hidden" name="access_key" value="58f76668-c082-4f2d-bd2a-5cdf2b8ba18e">
+    <input type="hidden" name="subject" value="New message from the Medley Technologies website">
+    <input class="trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label>Name<input id="name" name="name" autocomplete="name" required maxlength="100"></label>
+    <label>Email<input id="email" name="email" type="email" autocomplete="email" required maxlength="200"></label>
+    <label class="full">Organization (optional)<input id="organization" name="organization" autocomplete="organization" maxlength="200"></label>
+    <label class="full">Message<textarea id="message" name="message" required maxlength="5000"></textarea></label>
+    <!-- This is Web3Forms' shared hCaptcha key for free accounts -->
+    <div class="h-captcha full" data-sitekey="50b2fe65-b00b-4b9e-ad62-3ba471098be2"></div>
+    <button class="btn" type="submit">Send message</button>
+    <p id="status" class="full" role="status"></p>
+    <p class="note full">We only use your details to reply. Please don’t send confidential or export-controlled information here. This form uses Web3Forms and hCaptcha.</p>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="in">Medley Technologies LLC, Boulder, Colorado</div></footer>
+
+<script>
+{
+  const form = document.getElementById('contact-form');
+  const status = document.getElementById('status');
+  const button = form.querySelector('button');
+  const dark = matchMedia('(prefers-color-scheme: dark)').matches;
+  form.querySelector('.h-captcha').dataset.theme = dark ? 'dark' : 'light';
+
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    const data = Object.fromEntries(new FormData(form));
+    if (!data['h-captcha-response']) {
+      status.textContent = 'Please complete the check above the button first.';
+      return;
+    }
+    button.disabled = true;
+    status.textContent = 'Sending…';
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(data),
+      });
+      if (!response.ok) throw new Error('Status ' + response.status);
+      location.assign('/thankyou');
+      return;
+    } catch (error) {
+      console.error(error);
+      status.textContent = 'That didn’t send. Your message is still here, so please try again in a few minutes.';
+    }
+    window.hcaptcha?.reset();
+    button.disabled = false;
+  });
+}
+</script>
+<script src="https://js.hcaptcha.com/1/api.js" async defer></script>
+</body>
+</html>
